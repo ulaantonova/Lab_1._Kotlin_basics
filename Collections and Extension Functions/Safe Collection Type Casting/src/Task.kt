@@ -1,0 +1,11 @@
+// TODO: Змініть тип повернення на List<String>
+fun getReadOnlyList(): MutableList<String> {
+    val list = mutableListOf("A", "B", "C")
+    list.add("D")
+    return list
+}
+fun main() {
+    val fruits = getReadOnlyList()
+
+    println(fruits) // Виведе: [Apple, Banana, Orange]
+}
